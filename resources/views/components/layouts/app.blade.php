@@ -11,9 +11,12 @@
     @livewireStyles
 </head>
 
-<body>
+<body class="min-h-screen bg-canvas font-sans text-ink antialiased">
+    <livewire:ui.sticky-banner/>
     <livewire:ui.navbar />
-    {{ $slot }}
+    <main class="w-full">
+        {{ $slot }}
+    </main>
     @livewireScripts
 </body>
 
