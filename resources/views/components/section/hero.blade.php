@@ -1,6 +1,6 @@
 {{-- Section HERO --}}
 
-<div id="hero-section" >
+<div id="space">
     <div class="text-center lg:text-left">
         <span class="inline-flex items-center rounded-full bg-surface-dark-elevated/15 px-4 py-1 text-xs">
             Local Rental in Kuta Lombok

@@ -21,23 +21,23 @@ new class extends Component {
             </a>
 
             <div class="hidden items-center gap-1 text-sm lg:flex">
-                <a href="/"
+                <a href="{{ route('home') }}"
                     class="rounded-xs px-4 py-1.5 text-gray-600 transition-colors duration-200 hover:bg-surface-dark-elevated/5">
                     Home
                 </a>
-                <a href="/users"
+                <a href="{{ route('rental') }}"
                     class="rounded-xs px-4 py-1.5 text-gray-600 transition-colors duration-200 hover:bg-surface-dark-elevated/5">
-                    Users
+                    Rental
                 </a>
-                <a href="/about"
+                <a href="{{ route('about') }}"
                     class="rounded-xs px-4 py-1.5 text-gray-600 transition-colors duration-200 hover:bg-surface-dark-elevated/5">
                     About
                 </a>
-                <a href="/about"
+                <a href="{{ route('contact') }}"
                     class="rounded-xs px-4 py-1.5 text-gray-600 transition-colors duration-200 hover:bg-surface-dark-elevated/5">
                     Contact
                 </a>
-                <a href="/about"
+                <a href="{{ route('galeri') }}"
                     class="rounded-xs px-4 py-1.5 text-gray-600 transition-colors duration-200 hover:bg-surface-dark-elevated/5">
                     Galeri
                 </a>
@@ -72,23 +72,23 @@ new class extends Component {
     @if ($mobileMenuOpen)
         <div id="mobile-menu" class="mx-auto mt-2 max-w-7xl border-t border-hairline-soft pt-2 lg:hidden">
             <div class="flex flex-col gap-1 py-2 text-sm">
-                <a href="/"
+                <a href="{{ route('home') }}"
                     class="rounded-md px-3 py-2 text-gray-600 transition-colors duration-200 hover:bg-surface-dark-elevated/10">
                     Home
                 </a>
-                <a href="/users"
+                <a href="{{ route('rental') }}"
                     class="rounded-md px-3 py-2 text-gray-600 transition-colors duration-200 hover:bg-surface-dark-elevated/10">
-                    Users
+                    Rental
                 </a>
-                <a href="/about"
+                <a href="{{ route('about') }}"
                     class="rounded-md px-3 py-2 text-gray-600 transition-colors duration-200 hover:bg-surface-dark-elevated/10">
                     About
                 </a>
-                <a href="/about"
+                <a href="{{ route('contact') }}"
                     class="rounded-md px-3 py-2 text-gray-600 transition-colors duration-200 hover:bg-surface-dark-elevated/10">
                     Contact
                 </a>
-                <a href="/about"
+                <a href="{{ route('galeri') }}"
                     class="rounded-md px-3 py-2 text-gray-600 transition-colors duration-200 hover:bg-surface-dark-elevated/10">
                     Galeri
                 </a>

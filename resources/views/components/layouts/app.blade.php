@@ -17,6 +17,7 @@
     <main class="w-full">
         {{ $slot }}
     </main>
+    <x-layouts.footer />
     @livewireScripts
 </body>
 

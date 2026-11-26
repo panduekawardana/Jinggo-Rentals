@@ -111,14 +111,21 @@
     --text-nav-link: 0.875rem;
     --text-nav-link--font-weight: 500;
     --text-nav-link--line-height: 1.4;
-    --text-nav-link--letter-spacing: 0;
+
+    --animate-marquee: marquee var(--duration, 20s) linear infinite;
+
+    @keyframes marquee {
+        to {
+            transform: translateX(calc(-50% - (var(--gap) * 0.5)));
+        }
+    }
 }
 
 /* Hero */
 
 @layer {
-    #hero-section {
-        @apply mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-8 px-4 py-10 sm:px-6 md:gap-12 md:px-10 md:py-14 min-h-[70svh] lg:grid-cols-2 lg:px-16 lg:py-16
+    #space {
+        @apply mx-auto grid w-full max-w-7xl grid-cols-1 items-center gap-8 px-4 py-10 sm:px-6 md:gap-12 md:px-10 md:py-14 min-h-[80svh] lg:grid-cols-2 lg:px-16 lg:py-16
     }
     .hero-heading {
         @apply font-primary text-display-sm font-bold tracking-normal py-3 md:text-display-md lg:text-display-lg
@@ -126,5 +133,9 @@
 
     .description-hero {
         @apply max-w-lg text-body-md text-surface-dark-elevated/80 py-2
+    }
+
+    .sub-heading {
+        @apply text-4xl tracking-[-0.5px] font-semibold font-primary
     }
 }
